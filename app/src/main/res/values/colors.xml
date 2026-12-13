@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#FF4081</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#FFC107</color>
+    <color name="secondary_dark">#FFA000</color>
+    <color name="secondary_light">#FFECB3</color>
+    
+    <!-- Background Colors -->
+    <color name="background_primary">#FAFAFA</color>
+    <color name="background_secondary">#FFFFFF</color>
+    <color name="background_dark">#303030</color>
+    <color name="background_card">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_inverse">#FFFFFF</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Connection Status Colors -->
+    <color name="connected">#4CAF50</color>
+    <color name="disconnected">#F44336</color>
+    <color name="connecting">#FF9800</color>
+    
+    <!-- Button Colors -->
+    <color name="button_primary">#2196F3</color>
+    <color name="button_primary_pressed">#1976D2</color>
+    <color name="button_secondary">#FFFFFF</color>
+    <color name="button_secondary_pressed">#F5F5F5</color>
+    
+    <!-- Trackpad Colors -->
+    <color name="trackpad_background">#F5F5F5</color>
+    <color name="trackpad_border">#E0E0E0</color>
+    <color name="trackpad_touch_indicator">#2196F3</color>
+    <color name="trackpad_scroll_area">#E3F2FD</color>
+    
+    <!-- Click Button Colors -->
+    <color name="left_click_button">#4CAF50</color>
+    <color name="left_click_button_pressed">#388E3C</color>
+    <color name="right_click_button">#FF9800</color>
+    <color name="right_click_button_pressed">#F57C00</color>
+    <color name="middle_click_button">#9C27B0</color>
+    <color name="middle_click_button_pressed">#7B1FA2</color>
+    
+    <!-- Air Mouse Colors -->
+    <color name="air_mouse_active">#4CAF50</color>
+    <color name="air_mouse_inactive">#9E9E9E</color>
+    <color name="calibration_indicator">#FF4081</color>
+    
+    <!-- Keyboard Colors -->
+    <color name="key_background">#FFFFFF</color>
+    <color name="key_border">#E0E0E0</color>
+    <color name="key_pressed">#E3F2FD</color>
+    <color name="special_key_background">#F5F5F5</color>
+    
+    <!-- Divider and Border Colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border_light">#E0E0E0</color>
+    <color name="border_dark">#BDBDBD</color>
+    
+    <!-- Transparent Colors -->
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent_black">#80000000</color>
+    <color name="semi_transparent_white">#80FFFFFF</color>
+    
+    <!-- Material Design Colors -->
+    <color name="material_blue_grey_800">#37474F</color>
+    <color name="material_blue_grey_900">#263238</color>
+    <color name="material_deep_teal_500">#009688</color>
+    
+    <!-- Ripple Effect Colors -->
+    <color name="ripple_primary">#1A2196F3</color>
+    <color name="ripple_secondary">#1AFFC107</color>
+    <color name="ripple_white">#1AFFFFFF</color>
+</resources>

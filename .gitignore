@@ -1,0 +1,27 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+gradle-temp/
+gradle-8.9.zip
+*.apk
+*.aab
+
+# Local machine config (contains the SDK path)
+local.properties
+
+# IDE folders
+.idea/
+.vscode/
+*.iml
+
+# Compiled Java classes (PC server is built from ServerMain.java)
+*.class
+
+# JVM crash and replay logs
+hs_err_pid*.log
+replay_pid*.log
+
+# OS files
+.DS_Store
+Thumbs.db

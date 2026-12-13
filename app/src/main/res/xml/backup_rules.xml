@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Include shared preferences -->
+    <include domain="sharedpref" path="." />
+    <!-- Exclude sensitive data -->
+    <exclude domain="sharedpref" path="AirMousePrefs.xml" />
+</full-backup-content>

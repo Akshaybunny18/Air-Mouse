@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_primary">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary"
+        app:title="@string/keyboard_title"
+        app:titleTextColor="@color/text_white"
+        app:navigationIcon="@drawable/ic_arrow_back" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Text Input Area -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="@string/type_here">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etTextInput"
+                            android:layout_width="match_parent"
+                            android:layout_height="120dp"
+                            android:gravity="top|start"
+                            android:inputType="textMultiLine" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnSendText"
+                        style="@style/PrimaryButton"
+                        android:text="@string/send_text" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Special Keys -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/special_keys"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Row 1 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnCtrl"
+                            style="@style/SpecialKeyButton"
+                            android:text="@string/ctrl" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnAlt"
+                            style="@style/SpecialKeyButton"
+                            android:text="@string/alt" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnShift"
+                            style="@style/SpecialKeyButton"
+                            android:text="@string/shift" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnWin"
+                            style="@style/SpecialKeyButton"
+                            android:text="@string/windows_key" />
+
+                    </LinearLayout>
+
+                    <!-- Row 2 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnTab"
+                            style="@style/SpecialKeyButton"
+                            android:text="@string/tab" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnEnter"
+                            style="@style/SpecialKeyButton"
+                            android:text="@string/enter" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnEscape"
+                            style="@style/SpecialKeyButton"
+                            android:text="@string/escape" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSpace"
+                            style="@style/SpecialKeyButton"
+                            android:text="Space" />
+
+                    </LinearLayout>
+
+                    <!-- Row 3 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnBackspace"
+                            style="@style/SpecialKeyButton"
+                            android:text="@string/backspace" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnDelete"
+                            style="@style/SpecialKeyButton"
+                            android:text="@string/delete" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnHome"
+                            style="@style/SpecialKeyButton"
+                            android:text="Home" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnEnd"
+                            style="@style/SpecialKeyButton"
+                            android:text="End" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Function Keys -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/function_keys"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Function Keys Row 1 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF1"
+                            style="@style/FunctionKeyButton"
+                            android:text="F1" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF2"
+                            style="@style/FunctionKeyButton"
+                            android:text="F2" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF3"
+                            style="@style/FunctionKeyButton"
+                            android:text="F3" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF4"
+                            style="@style/FunctionKeyButton"
+                            android:text="F4" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF5"
+                            style="@style/FunctionKeyButton"
+                            android:text="F5" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF6"
+                            style="@style/FunctionKeyButton"
+                            android:text="F6" />
+
+                    </LinearLayout>
+
+                    <!-- Function Keys Row 2 -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF7"
+                            style="@style/FunctionKeyButton"
+                            android:text="F7" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF8"
+                            style="@style/FunctionKeyButton"
+                            android:text="F8" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF9"
+                            style="@style/FunctionKeyButton"
+                            android:text="F9" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF10"
+                            style="@style/FunctionKeyButton"
+                            android:text="F10" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF11"
+                            style="@style/FunctionKeyButton"
+                            android:text="F11" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnF12"
+                            style="@style/FunctionKeyButton"
+                            android:text="F12" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
